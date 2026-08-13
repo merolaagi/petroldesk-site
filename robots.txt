@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://petroldesk.com/sitemap.xml
